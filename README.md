@@ -1,37 +1,34 @@
 # SizeForge
 
-**Give your files a little more weight.**
+**Добавь своим файлам немного веса.**
 
-SizeForge is a lightweight Windows utility designed to increase the size of executable files (EXE) by adding inert data to the end of a file.
+SizeForge — лёгкая утилита для Windows, предназначенная для точного увеличения размера исполняемых файлов EXE путём добавления дополнительных инертных данных в конец файла.
 
-Choose an executable, specify the amount of additional data, and let SizeForge handle the rest.
+Выберите программу, укажите желаемый объём и позвольте SizeForge сделать остальное.
 
-### ✨ Features
+## ✨ Возможности
 
-- **Precise Size Control** — Add an exact amount of data to your files.
-- **Flexible Units** — Work with Bytes, Kilobytes (KB), and Megabytes (MB).
-- **Simple Interface** — Clean and intuitive user experience.
-- **Original Preservation** — Your original files remain untouched.
-- **Fast Processing** — Lightweight file processing without unnecessary overhead.
-- **Progress Tracking** — See the size difference and processing results.
+- **Точное увеличение размера** — добавление заданного количества данных.
+- **Гибкие единицы измерения** — байты, килобайты (KB) и мегабайты (MB).
+- **Простой интерфейс** — удобное и понятное управление.
+- **Сохранение оригинала** — исходный файл остаётся нетронутым.
+- **Быстрая обработка** — минимум лишних операций.
+- **Контроль процесса** — отображение исходного и итогового размера файла.
 
-### 🖥️ Platform
+## 🖥️ Поддерживаемые системы
 
-- Windows 10 / 11
-- EXE file support
+- Windows 10
+- Windows 11
+- Формат файлов EXE
 
-### ⚙️ How It Works
+## ⚙️ Как пользоваться
 
-1. Select an EXE file.
-2. Enter the desired additional size.
-3. Choose your preferred unit.
-4. Click **Add Size**.
-5. Save your modified copy.
+1. Выберите EXE-файл.
+2. Укажите желаемый дополнительный размер.
+3. Выберите единицу измерения.
+4. Нажмите кнопку **Add Size**.
+5. Сохраните обработанную копию.
 
-SizeForge uses inert padding data to increase file size without intentionally changing the executable's program logic.
+## 🔧 Принцип работы
 
-**Note:** Modifying a digitally signed executable invalidates its digital signature. Compatibility with every executable is not guaranteed.
-
-### 📌 Project
-
-SizeForge is designed to be a simple, lightweight and convenient tool for precise executable file size adjustment.
+SizeForge добавляет инертные
