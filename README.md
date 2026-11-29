@@ -1,39 +1,37 @@
-# SizeForge (Python)
+# SizeForge
 
-Создаёт копию EXE-файла, увеличенную **ровно** на заданное число байт / KB / MB. Данные (нули) дописываются
-в конец копии; код, PE-структура и ресурсы не затрагиваются. Оригинал только читается и никогда не перезаписывается.
+**Give your files a little more weight.**
 
-## Запуск из исходников
-    pip install -r requirements.txt
-    python sizeforge.py
+SizeForge is a lightweight Windows utility designed to increase the size of executable files (EXE) by adding inert data to the end of a file.
 
-## Сборка в EXE (Windows)
-Установите Python 3.9+ с python.org (при установке включите "Add python.exe to PATH"), затем просто запустите:
+Choose an executable, specify the amount of additional data, and let SizeForge handle the rest.
 
-    build.bat
+### ✨ Features
 
-Результат: `dist\SizeForge.exe` (один файл, Python на другом ПК не нужен).
+- **Precise Size Control** — Add an exact amount of data to your files.
+- **Flexible Units** — Work with Bytes, Kilobytes (KB), and Megabytes (MB).
+- **Simple Interface** — Clean and intuitive user experience.
+- **Original Preservation** — Your original files remain untouched.
+- **Fast Processing** — Lightweight file processing without unnecessary overhead.
+- **Progress Tracking** — See the size difference and processing results.
 
-Вручную:
+### 🖥️ Platform
 
-    pip install pyinstaller tkinterdnd2
-    pyinstaller --noconfirm --onefile --windowed --name SizeForge --icon assets\SizeForge.ico --add-data "assets;assets" --collect-all tkinterdnd2 sizeforge.py
+- Windows 10 / 11
+- EXE file support
 
-## Тесты
-    python -m unittest test_core -v
+### ⚙️ How It Works
 
-## Файлы
-- `sizeforge.py` - интерфейс (tkinter), история, темы, уведомления
-- `core.py` - разбор размера, чтение PE, добавление данных и проверка результата
-- `test_core.py` - тесты ядра
-- `assets/` - иконка и логотип
-- Данные пользователя: `%APPDATA%\SizeForge\` (history.json, settings.json)
+1. Select an EXE file.
+2. Enter the desired additional size.
+3. Choose your preferred unit.
+4. Click **Add Size**.
+5. Save your modified copy.
 
-## Как работает
-1. Копирование блоками по 1 MB во временный `*.sizeforge.part`, параллельно SHA-256 исходных данных.
-2. Дописывание ровно N нулевых байт.
-3. Проверка: длина файла, SHA-256 исходной части, хвост состоит только из нулей.
-4. Только после успеха временный файл переименовывается в итоговый; при ошибке/отмене удаляется.
+SizeForge uses inert padding data to increase file size without intentionally changing the executable's program logic.
 
-1 KB = 1024 байта, 1 MB = 1 048 576 байт. Дробные значения округляются до байта; точное число показано под полем ввода.
-Любое изменение EXE нарушает его цифровую подпись - программа предупреждает об этом.
+**Note:** Modifying a digitally signed executable invalidates its digital signature. Compatibility with every executable is not guaranteed.
+
+### 📌 Project
+
+SizeForge is designed to be a simple, lightweight and convenient tool for precise executable file size adjustment.
